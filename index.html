@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StevensHerrera</title>
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <style>
+        :root {
+            --primary: #3869d4; /* Azul profesional */
+            --dark: #1e293b;
+            --light: #f8fafc;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        body { background-color: var(--light); color: var(--dark); line-height: 1.6; }
+        
+        /* Navegación */
+        nav { background: white; padding: 1rem 10%; display: flex; justify-content: space-between; position: fixed; width: 100%; top: 0; box-shadow: 0 2px 5px rgba(0,0,0,0.1); z-index: 1000; }
+        nav a { text-decoration: none; color: var(--dark); margin-left: 20px; font-weight: 500; }
+        
+        /* Hero Section */
+        .hero { height: 100 vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 0 10%; background: linear-gradient(135deg, #fff 0%, #e2e8f0 100%); }
+        .hero h1 { font-size: 3rem; margin-bottom: 10px; }
+        .hero p { font-size: 1.2rem; color: #64748b; margin-bottom: 20px; }
+
+        /* Secciones Generales */
+        section { padding: 80px 10%; }
+        h2 { text-align: center; margin-bottom: 40px; font-size: 2rem; border-bottom: 3px solid var(--primary); display: inline-block; width: auto; }
+        .container { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+
+        /* Botones y Enlaces */
+        .btn { background: var(--primary); color: white; padding: 10px 25px; border-radius: 5px; text-decoration: none; display: inline-block; transition: 0.3s; }
+        .btn:hover { opacity: 0.9; transform: translateY(-2px); }
+        .linkedin-btn { background: #0077b5; margin-top: 20px; }
+
+        /* Contacto */
+        .contact-box { background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); text-align: center; width: 100%; max-width: 500px; }
+        
+        footer { text-align: center; padding: 20px; background: var(--dark); color: white; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo"><strong>SH</strong></div>
+        <div>
+            <a href="#inicio">Inicio</a>
+            <a href="#sobre-mi">Sobre mí</a>
+            <a href="#contacto">Contacto</a>
+        </div>
+    </nav>
+    <br>
+    <br>
+    <section id="inicio" class="hero">
+        <h1>Hola, isaac camilo</h1>
+        <p>Soy de programacion enfocada en resultados.</p>
+        <a href="https://linkedin.com" target="_blank" class="btn linkedin-btn">
+            <i class="fab fa-linkedin"></i> Ver mi LinkedIn
+        </a>
+    </section>
+
+    <section id="sobre-mi">
+        <div style="text-align:center">
+            <h2>Sobre Mí</h2>
+            <p style="max-width: 700px; margin: 0 auto;">
+                Soy un profesional apasionado. Tengo experiencia en diseño grafico. 
+                Me enfoco en crear soluciones eficientes y seguir aprendiendo cada día.
+            </p>
+        </div>
+    </section>
+
+    <section id="contacto">
+        <div style="text-align:center">
+            <h2>Contacto</h2>
+            <div class="container">
+                <div class="contact-box">
+                    <p>¿Tienes un proyecto en mente o quieres charlar?</p>
+                    <p><strong>Email:</strong> ordonespabonisaaccamilo@gmail.com</p>
+                    <br>
+                    <a href="mailto:tu-correo@ejemplo.com" class="btn">Enviar un Correo</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 [Tu Nombre] | Diseñado con HTML y CSS</p>
+    </footer>
+
+</body>
+</html>
